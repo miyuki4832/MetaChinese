@@ -10,6 +10,10 @@ MetaChinese is an experiment in how words carry meaning. Each root has a Chinese
 
 [快速上手 · Quick start](#quick-start) · [组合规范 · Specification](SPEC.md) · [双语样例 · Examples](examples/readings.json) · [贡献 · Contributing](CONTRIBUTING.md)
 
+**[这 35 个字是怎么选出来的？](docs/README.md)**　从「水 → 空位 → 泉 → 耳」看一次取舍，逐字核对早期用例、被撤回的候选与反例。26 份快照记录了每格的变动。
+
+**[How were the 35 characters selected?](docs/README.md)** Follow the Water noun slot from 水 through a vacancy and 泉 to 耳. Compare 26 snapshots, references, rejected alternatives and open questions. The detailed notes are in Chinese.
+
 ## 从「听了，却没听见」开始 / Listening without hearing
 
 你把耳朵贴在门上，听了半分钟，却什么也没听见。这句话为什么成立？「倾听」描述你把注意力投向声音，「听见」则说明你确实感知到了声音。要构造「倾听」的词义，规则得允许门后一直安静。

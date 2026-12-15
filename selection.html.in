@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="七行五列，26 份矩阵快照。逐字查看 MetaChinese 的选义、被撤回的候选、文献定位和反例。">
+<title>35 个字是怎么选出来的？ · MetaChinese 选字档案</title>
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<header><a class="brand" href="./"><b>字</b>MetaChinese</a>
+<nav><a href="#method">方法</a><a href="#versions">版本</a><a href="{{repo}}">GitHub ↗</a></nav></header>
+<main>
+<div class="intro">
+  <div><div class="label">研究档案　 /　 SELECTION NOTES　 01</div>
+    <h1>这 <em>35</em> 个字是怎么选出来的？</h1>
+    <p>{{intro}}<a href="#versions">查看时间依据 ↓</a></p>
+    <p class="fine">归档时间只反映保存间隔。全部 35 字仍是候选，正式准入 0 字。</p>
+  </div>
+  <aside>
+    <h2>为什么水行会选「耳」？</h2>
+    <div class="sample"><a href="#v0.1.0">水</a> → <a href="#v0.2.0">空</a> → <a href="#v0.5.0">泉</a> → <a href="#耳">耳</a></div>
+    <p>「泉」和水的联系更直接，但它指的是水，还是水涌出的地方？改选「耳」解决了一处歧义，也引入了新的争议。</p>
+  </aside>
+</div>
+<noscript><a href="{{repo}}/blob/main/docs/README.md">请打开完整文字版，逐字查看资料。</a></noscript>
+<section id="browse">
+  <div class="matrix">
+    <div class="row"><h2>七行五列</h2><input id="search" type="search" placeholder="搜字、旧候选或释义" aria-label="搜字、旧候选或释义"></div>
+    <div class="row filters"><button id="all" aria-pressed="true">全部 35</button><button id="bounded" aria-pressed="false">初审通过 24</button><button id="open" aria-pressed="false">待审 11</button><span id="found" role="status"></span></div>
+    <div class="grid" id="grid"></div>
+    <p class="fine">○ 标出待审项。点击格子查看当前选义与履历。<br>也可以从这几处争议开始看。</p>
+    <div class="shortcuts"><a href="#赤">熱 → 赤</a><a href="#至">同 → 空 → 至</a><a href="#折">析 → 折</a><a href="#行">登 → 行</a></div>
+  </div>
+  <article id="entry" aria-live="polite">
+    <div class="row"><span class="label" id="meta"></span><button id="copy">复制此字链接</button></div>
+    <div class="title"><strong id="char"></strong><h2 id="gloss"></h2></div>
+    <p id="sense"></p><div id="trail"></div>
+    <h3>文献中的用例</h3><p id="evidence"></p><a id="source"></a>
+    <h3>这一格的取舍</h3><p id="choice"></p>
+    <h3>反例与未决问题</h3><p id="boundary"></p>
+  </article>
+</section>
+<section id="method">
+  <div class="label">01　 /　 METHOD</div><h2>一个字怎样进入候选表？</h2>
+  <div class="rules">{{rules}}</div><p>{{status}}</p>
+</section>
+<section id="versions">
+  <div class="label">02　 /　 ARCHIVE</div><h2>沿着 26 次保存往回看</h2>
+  <p>{{time}}</p>
+  <div class="archive">
+    <div>
+      <div class="row"><button id="prev" aria-label="上一版">←</button><output id="rev"></output><button id="next" aria-label="下一版">→</button></div>
+      <input type="range" min="0" max="25" id="range" aria-label="矩阵快照">
+      <div class="grid history" id="replay"></div>
+      <p id="change" aria-live="polite"></p>
+      <span class="fine">朱色为相对上版变动的格子，· 为空位。日期均为 2026 年 11 月 29 日。</span>
+    </div>
+    <ol>{{steps}}</ol>
+  </div>
+</section>
+<section class="footnote">
+  <h2>核对资料</h2><p>{{attribution}}</p><p>{{correction}}</p>
+  <p><a href="versions.json">26 版简表</a>　<a href="notes.json">逐字说明</a>　<a href="{{repo}}/blob/main/spec/seven_by_five_matrix_review.json">精确选义</a>　<a href="{{repo}}/blob/main/docs/README.md">完整文字版</a>　<a href="{{repo}}/blob/main/CONTRIBUTING.md">提出反例 ↗</a></p>
+</section>
+</main>
+<footer>MetaChinese　·　miyuki4832　 /　原创文档与数据 CC BY 4.0　 /　代码 MIT</footer>
+<script id="records" type="application/json">{{data}}</script>
+<script src="guide.js"></script>
+</body>
+</html>
