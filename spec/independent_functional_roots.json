@@ -1,0 +1,19 @@
+{
+  "selected_functional_roots": [
+    {
+      "character": "名",
+      "single_design_function": "将语义及指称中心已经明确的概念固定为名词用法。",
+      "functional_root_id": "IFUNC-NAM-N-01"
+    },
+    {
+      "character": "乍",
+      "single_design_function": "将意义及论元结构已经明确的述谓固定为动词用法。",
+      "functional_root_id": "IFUNC-ZHA-V-01"
+    },
+    {
+      "character": "然",
+      "single_design_function": "将已经明确的对象性质固定为形容词用法。",
+      "functional_root_id": "IFUNC-RAN-ADJ-01"
+    }
+  ]
+}

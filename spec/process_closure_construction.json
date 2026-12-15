@@ -1,0 +1,36 @@
+{
+  "schema": "meta-process-closure-construction/1",
+  "version": "0.1.0",
+  "operation": "对已有明确过程附加既，保留原受事性质、角色及评价阶段；既仅作用于正在进行的同一过程片段。",
+  "phase_heads": [
+    "行",
+    "退",
+    "焚",
+    "涉",
+    "折",
+    "取",
+    "埶",
+    "熯"
+  ],
+  "new_base_constructions": [
+    "patient_properties"
+  ],
+  "new_base_heads": [
+    "焚",
+    "折",
+    "取",
+    "埶",
+    "熯"
+  ],
+  "max_direct_children": 4,
+  "constraints": [
+    "直接构件仍为2–4个壹研究根；内部语义树不自动升为叁层。",
+    "沿用性质冲突、重复性质、利与植物受事的兼容性检查。",
+    "性质按内层合同预先指定的范围和阶段评价，不强制改为停止之后或全过程保持。",
+    "停止不推出结果完成、受事消失、性质改变、熄火或任务成功。",
+    "旦或夕只限定外层停止阶段；超出4个直接构件仍不可用。",
+    "不以此自动开放其他词项、重复既或无明确角色绑定的结构。"
+  ],
+  "formal_admission": false,
+  "single_character_assignment": null
+}

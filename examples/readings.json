@@ -1,0 +1,9 @@
+[
+  {"sequence":"耳視","reading":"target","status":"constructed","meaning":"施视者实际察看耳","gloss":"Look at an ear."},
+  {"sequence":"耳視","reading":"sensory_channel","status":"constructed","meaning":"主体用耳主动倾听指定声音或声源","gloss":"Listen actively to a particular sound or source."},
+  {"sequence":"旦炙熯","reading":"target","status":"constructed","meaning":"在天明时段：施作者以曝烤方式使同一受事因火热失湿转干","gloss":"At dawn, an agent dries something by exposing it to heat from a fire."},
+  {"sequence":"白赤时","reading":"target","status":"parameterized","meaning":"同一承载者由白色转为红色","gloss":"The same bearer changes from white to red. The process and interval remain open."},
+  {"sequence":"日月则","reading":"target","status":"parameterized","meaning":"太阳天体与月亮天体的连接关系【关系待指定】","gloss":"The relation between the Sun and Moon is unspecified."},
+  {"sequence":"赤白","reading":"target","status":"conflict","meaning":null,"gloss":"Two incompatible colors in the same scope."},
+  {"sequence":"日月","reading":"target","status":"unsupported","meaning":null,"gloss":"No registered composition rule for this pair."}
+]

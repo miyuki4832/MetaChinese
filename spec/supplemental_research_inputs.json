@@ -1,0 +1,58 @@
+{
+  "schema": "meta-supplemental-research-inputs/1",
+  "version": "0.4.0",
+  "lexical_senses": {
+    "日": "sun.celestial",
+    "月": "moon.celestial",
+    "金": "metal.material",
+    "木": "wood.tree",
+    "水": "water.material",
+    "火": "fire.combustion",
+    "土": "soil.material"
+  },
+  "lexical_labels": {
+    "日": "太阳天体",
+    "月": "月亮天体",
+    "金": "金属材料",
+    "木": "活树",
+    "水": "水物质",
+    "火": "燃烧着的火／火焰",
+    "土": "土壤物质"
+  },
+  "lexical_concepts": {
+    "日": "sun",
+    "月": "moon",
+    "金": "metal",
+    "木": "tree",
+    "水": "water",
+    "火": "flame",
+    "土": "soil"
+  },
+  "functions": {
+    "名": "N",
+    "乍": "V",
+    "然": "Adj",
+    "时": "Tra",
+    "则": "Conn"
+  },
+  "patient_heads": [
+    "折",
+    "取",
+    "焚",
+    "熯",
+    "埶",
+    "易"
+  ],
+  "policies": [
+    "七元素名词从已有ontology明确义项恢复；金不暗改黄金，木不暗改木材，日月不暗改历日历月。现代可用性与早期证据核定分别记录。",
+    "名乍然使用已有类别声明功能，保持原词义与论元；输入缺少对应词类的明确用义时保留缺口，不替它发明动作或指称中心。",
+    "时保留同一承载者的起始状态、目标状态、过程和时间范围；则保留两个输入以及未指定的连接关系，不默认因果。",
+    "所有构造仍用2–4个直接构件；原矩阵35格不被这些输入替换或重复填充。功能字不强配五行行属。"
+  ],
+  "lexical_source": "spec/lexical_roots.json",
+  "functional_sources": [
+    "spec/independent_functional_roots.json",
+    "spec/author_class_markers.json"
+  ],
+  "authority": "MetaChinese / 2026-12-09"
+}

@@ -1,0 +1,483 @@
+{
+  "schema": "meta-chinese-seven-by-five-working-matrix/0.1",
+  "version": "0.23.9",
+  "date": "2026-11-29",
+  "hard_constraints": [
+    "同一个选定义项必须满足元素行属",
+    "同一个选定义项必须满足词性或功能列",
+    "所选字及目标义必须通过最早期时间层位审查；不以早形、专名、声符或晚出别义代替"
+  ],
+  "row_policy": "关联不要求排他，不要求同行全由名格词项派生。",
+  "column_policy": "列功能与格内词义分开；列头不增加词汇子根数量，不自动升阶。",
+  "cells": [
+    {
+      "cell_id": "MATRIX-日-名-01",
+      "row": "日",
+      "column": "名",
+      "character": "旦",
+      "single_selected_sense": "天明这一时段。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-日-乍-01",
+      "row": "日",
+      "column": "乍",
+      "character": "行",
+      "single_selected_sense": "同一被追踪实体相对事先给定空间参照，沿路径发生位置变化的物理移行；明确现代一般抽象，不兼道路、德行、行政施行或机器功能。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "同一被追踪的移行实体",
+        "事先给定空间参照及被追踪位置",
+        "时段与否定/模态/体貌作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-日-然-01",
+      "row": "日",
+      "column": "然",
+      "character": "杲",
+      "single_selected_sense": "明亮这一视觉性质；不兼太阳天体、日出动作或高。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-日-时-01",
+      "row": "日",
+      "column": "时",
+      "character": "出",
+      "single_selected_sense": "同一物理所指由未显见转为显见的物理显出变化；不含从不存在到存在、仅观察者开始观看/注意/获知而物理显现关系未变、抽象发布或普通出门。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "同一物理显出对象",
+        "预先给定的显见参照",
+        "显出过程片段"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-日-则-01",
+      "row": "日",
+      "column": "则",
+      "character": "逐",
+      "single_selected_sense": "施事朝着赶及特定对象而行进的有向追赶关系；不蕴含已经赶及或捕获，不兼仅尾随、竞跑、驱逐、抽象追求。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "追赶行进的施事",
+        "明示的被追目标",
+        "事前明确的时间与参照及体貌模态作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-月-名-01",
+      "row": "月",
+      "column": "名",
+      "character": "夕",
+      "single_selected_sense": "傍晚这一时段；不兼月亮本体、整个夜晚或祭月动作。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-月-乍-01",
+      "row": "月",
+      "column": "乍",
+      "character": "退",
+      "single_selected_sense": "运动体相对既定参照向后移动。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "相对位移的运动体",
+        "由语境或已审构式事先许可的参照",
+        "参照框架内预先给定的前后方向映射",
+        "判断后移的过程区间",
+        "否定/模态/体貌作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-月-然-01",
+      "row": "月",
+      "column": "然",
+      "character": "白",
+      "single_selected_sense": "白色这一颜色性质；不兼明亮、空无、清白、说明或排行。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-月-时-01",
+      "row": "月",
+      "column": "时",
+      "character": "朏",
+      "single_selected_sense": "同一月相循环中，同一月体由月初隐暗相进入本轮初生细月牙相的阶段变化；不含云散、当地首见或任意初现。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "同一月体M",
+        "同一月相循环C",
+        "较前隐暗相P",
+        "较后初生细月牙相Q",
+        "同一时间范围和模态/否定作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-月-则-01",
+      "row": "月",
+      "column": "则",
+      "character": "視",
+      "single_selected_sense": "施视者实际把视觉注意投入指定目标的察看关系；不保证成功看见、辨认或真知识，不含检查/侦察目的。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "施视者A",
+        "指定物理察看目标B或其呈现场景",
+        "同一察看活动、外层参照/时间和模态/否定作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-火-名-01",
+      "row": "火",
+      "column": "名",
+      "character": "舌",
+      "single_selected_sense": "舌这一身体器官；当前证据覆盖人舌，不由人身病例证明古义排除动物，不兼言辞、说话、铃舌或锁舌。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-火-乍-01",
+      "row": "火",
+      "column": "乍",
+      "character": "焚",
+      "single_selected_sense": "施作者用火烧受事。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "实施用火烧的一方",
+        "被施火烧的受事"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-火-然-01",
+      "row": "火",
+      "column": "然",
+      "character": "赤",
+      "single_selected_sense": "红色这一颜色性质；不兼高温、发光、赤裸、空无或忠诚。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-火-时-01",
+      "row": "火",
+      "column": "时",
+      "character": "熯",
+      "single_selected_sense": "同一受事因火热作用失去原有水湿并转干；不等任意升温、焚烧、烘烤方式或风干。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "火因/施作方A（可与火源H同指）",
+        "火源H",
+        "同一受事或指定部分T",
+        "前湿态P",
+        "后干态Q",
+        "同一时间和模态/否定作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-火-则-01",
+      "row": "火",
+      "column": "则",
+      "character": "炙",
+      "single_selected_sense": "施作者使预定受事或其指定部分向已定热源敞露，以曝烤方式实际承受该源的热作用。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "施作者A",
+        "预定实体受事或指定部分T",
+        "预定热源/供热区域H",
+        "同一时间I、参照F及模态/否定/体貌作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-水-名-01",
+      "row": "水",
+      "column": "名",
+      "character": "耳",
+      "single_selected_sense": "耳这一身体器官；不兼听动作、听力程度、器柄、边侧或语气词。人体病例仅限定现有证据覆盖，不推古义人类专有。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-水-乍-01",
+      "row": "水",
+      "column": "乍",
+      "character": "涉",
+      "single_selected_sense": "运动者以水域另一侧为到达方向，进行渡越该水域的过程；完整渡越以到达另一侧为完成条件，不由进行、命令或卜问断言已到达。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "渡越的运动者",
+        "被渡越的水域",
+        "预定的两侧及到达方向"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-水-然-01",
+      "row": "水",
+      "column": "然",
+      "character": "黑",
+      "single_selected_sense": "黑色这一颜色性质；不兼黑暗程度、邪恶、墨刑、旱灾或未显见。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-水-时-01",
+      "row": "水",
+      "column": "时",
+      "character": "既",
+      "single_selected_sense": "一个已在进行的过程止息，该过程片段不再继续；不包含目标成功、全部任务完成、吃饱或副词已经。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "被述过程及其身份",
+        "止息前后的同一过程片段",
+        "预定时间参照"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-水-则-01",
+      "row": "水",
+      "column": "则",
+      "character": "至",
+      "single_selected_sense": "移动者因同一相关移行达到预定地点的空间到达关系；不兼时间截止、数量极值、招致、仅趋向或仅位于。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "被追踪移动者A",
+        "预定的到达地点或区域G",
+        "同一相关移行事件e、时间I、空间参照F和模态/否定作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-木-名-01",
+      "row": "木",
+      "column": "名",
+      "character": "目",
+      "single_selected_sense": "眼这一身体器官；当前证据覆盖到人眼，不由该实例证明古义排除动物眼，也不预先扩到镜头。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-木-乍-01",
+      "row": "木",
+      "column": "乍",
+      "character": "折",
+      "single_selected_sense": "施作者使预定实体受事的原有材料连续连接经断裂或切断而实际中断，使指定相连部分在该断处分离；不含仅弯曲、拆扣或已分物拉远。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "施作者A",
+        "预定实体受事T",
+        "预定连续材料连接K",
+        "同一时间及模态/否定作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-木-然-01",
+      "row": "木",
+      "column": "然",
+      "character": "直",
+      "single_selected_sense": "形体不弯曲",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "施作者A",
+        "预定实体受事T",
+        "预定连续材料连接K",
+        "同一时间和作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-木-时-01",
+      "row": "木",
+      "column": "时",
+      "character": "死",
+      "single_selected_sense": "同一曾活生命体的生命终止变化；不兼致使杀、一般活动停止、枯干、失叶、消失或物质毁灭。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "同一生命体x",
+        "死亡事件e",
+        "预先明示或语境绑定的时间I与情态否定作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-木-则-01",
+      "row": "木",
+      "column": "则",
+      "character": "束",
+      "single_selected_sense": "实体M与实体X处于实际捆系保持的物理关系，限制X相关部位或成员的自由散离/活动；不泛指所有限制。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "明示实体约束物M",
+        "明示被系束实体/物组X及预先许可的相关部位/成员范围",
+        "同一时间区间I、物理参照环境F及模态/否定作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-金-名-01",
+      "row": "金",
+      "column": "名",
+      "character": "自",
+      "single_selected_sense": "鼻这一身体器官，采用早期字形自；不兼自己、亲自、从、自然、嗅闻、呼吸或器物鼻。鼻仅作现代释义，不另登记同义根。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-金-乍-01",
+      "row": "金",
+      "column": "乍",
+      "character": "取",
+      "single_selected_sense": "施作者对实体受事实行取获的基础词汇事件类；控制/可支配仅作说明，不是充足判据，不兼仅选择、嫁娶、抽象权限或任职。进行、欲取、命取、卜问不自动断言完成。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "取得的施作者",
+        "被取得的实体受事"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-金-然-01",
+      "row": "金",
+      "column": "然",
+      "character": "利",
+      "single_selected_sense": "刃口锋利",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-金-时-01",
+      "row": "金",
+      "column": "时",
+      "character": "易",
+      "single_selected_sense": "施予方G以定向给付方式把同一实体T给受领方R；完成时R已就本次给付实际受领T，不兼交换/一般改变或偶然致获。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "施予方G",
+        "实际实体T",
+        "定向受领方R",
+        "同一给付事件e、时段、体貌/模态/否定范围"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-金-则-01",
+      "row": "金",
+      "column": "则",
+      "character": "用",
+      "single_selected_sense": "承担者在一明示活动中实际动用实体器物的使用关系；不兼任用人员、材料耗用、因而或实行。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "已绑定活动E的承担者A",
+        "明示的实体器物R",
+        "同一活动/使用事件、时间和否定/模态作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-土-名-01",
+      "row": "土",
+      "column": "名",
+      "character": "山",
+      "single_selected_sense": "山这一类地形对象；排除山神、专名、坟墓、冰山或泛称堆物。高起是识别线索，不作足以涵盖一切高起地形的完整定义。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-土-乍-01",
+      "row": "土",
+      "column": "乍",
+      "character": "埶",
+      "single_selected_sense": "施作者把植物栽置于栽植处，实施栽种动作；不蕴含该植物随后成活、生长或获得收成。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "栽种施作者",
+        "被栽植的植物",
+        "栽植处"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-土-然-01",
+      "row": "土",
+      "column": "然",
+      "character": "黃",
+      "single_selected_sense": "黄色这一颜色性质；不含病色、中央位置或贵重评价。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false
+    },
+    {
+      "cell_id": "MATRIX-土-时-01",
+      "row": "土",
+      "column": "时",
+      "character": "入",
+      "single_selected_sense": "同一预定物理所指相对事先明确内外的空间域由外侧进入内侧；不兼纳贡、收入、抽象纳入、隐没或不可见。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "预定的同一物理所指X",
+        "事先明确内外边界的空间域D",
+        "时间及体貌/否定/模态作用域"
+      ]
+    },
+    {
+      "cell_id": "MATRIX-土-则-01",
+      "row": "土",
+      "column": "则",
+      "character": "才",
+      "single_selected_sense": "对象位于明确空间地点的定位关系；不兼时间在某日、一般存在、才能、刚才、只有才、灾或从某处来。在仅作现代释义，不另登记。",
+      "status": "provisional",
+      "atomicity_proven": false,
+      "production_enabled": false,
+      "semantic_roles": [
+        "被定位的对象",
+        "明示的空间地点或区域",
+        "预先给定的时空参照"
+      ]
+    }
+  ]
+}

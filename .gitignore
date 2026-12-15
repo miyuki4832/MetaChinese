@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.env*
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.bak
+*.bkp
+output/
+tmp/
+online_cache/
+local_library/
+external_sources/
+research_dictionary.json

@@ -1,0 +1,30 @@
+{
+  "schema": "meta-sensory-channel-construction/1",
+  "version": "0.3.0",
+  "rule_id": "sensory_channel",
+  "construction": "感官器官名根＋視",
+  "operation": "首根指定感官通道；末根保留主体主动投入注意于目标的关系框架。视觉模态在此特定构式中由首根的通道覆盖。",
+  "scope": "采用耳視的明确感官转换，不改变原表視的单独视觉义。舌視→一般FEEL仅保留为未采用提案。",
+  "preserved": [
+    "主体主动投入感官注意",
+    "注意指向明确目标",
+    "不保证成功知觉、辨认或认识"
+  ],
+  "overridden": [
+    "視单独使用的视觉通道由首根明确替换"
+  ],
+  "channels": {
+    "耳": {
+      "channel": "听觉",
+      "meaning": "主体用耳主动倾听指定声音或声源",
+      "english_hints": [
+        "listen"
+      ],
+      "excludes": [
+        "必然听见",
+        "服从",
+        "听懂"
+      ]
+    }
+  }
+}

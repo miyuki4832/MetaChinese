@@ -1,0 +1,53 @@
+{
+  "ontology": [
+    {
+      "label": "日",
+      "sense_id": "sun.celestial",
+      "primitive_id": "PRIM-SUN",
+      "working_definition": "地球所属的太阳这一恒星",
+      "exclusions": "不含白昼、日期、日常或时间单位"
+    },
+    {
+      "label": "月",
+      "sense_id": "moon.celestial",
+      "primitive_id": "PRIM-MOON",
+      "working_definition": "地球的天然卫星月球",
+      "exclusions": "不含历法月份、月薪或月形"
+    },
+    {
+      "label": "金",
+      "sense_id": "metal.material",
+      "primitive_id": "PRIM-METAL",
+      "working_definition": "具有金属材料性质的一类物质",
+      "exclusions": "不含黄金专名、金钱、金色或五行分类"
+    },
+    {
+      "label": "木",
+      "sense_id": "wood.tree",
+      "primitive_id": "PRIM-TREE",
+      "working_definition": "木本植物这一生物体",
+      "exclusions": "不含木材材料义、木制品、迟钝隐喻"
+    },
+    {
+      "label": "水",
+      "sense_id": "water.material",
+      "primitive_id": "PRIM-WATER",
+      "working_definition": "常温常压下通常所称的水这一物质",
+      "exclusions": "不含水域、液体的泛称、行情水准等转义"
+    },
+    {
+      "label": "火",
+      "sense_id": "fire.combustion",
+      "primitive_id": "PRIM-FIRE",
+      "working_definition": "燃烧过程或其可见火焰",
+      "exclusions": "不含热度、武器火力、怒气、火车等词汇化义"
+    },
+    {
+      "label": "土",
+      "sense_id": "soil.material",
+      "primitive_id": "PRIM-SOIL",
+      "working_definition": "地表可耕或可覆盖地面的土壤物质",
+      "exclusions": "不含国土、地方、土气或土产"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "root_concepts": {
+    "杲": "bright",
+    "白": "white",
+    "赤": "red",
+    "黑": "black",
+    "黃": "yellow",
+    "直": "straight",
+    "利": "sharp",
+    "目": "eye",
+    "耳": "ear",
+    "自": "nose",
+    "舌": "tongue",
+    "山": "mountain",
+    "旦": "dawn",
+    "夕": "evening",
+    "行": "move",
+    "退": "retreat",
+    "焚": "burn",
+    "涉": "cross",
+    "折": "sever",
+    "取": "take",
+    "埶": "plant",
+    "熯": "dry",
+    "炙": "expose",
+    "既": "stop",
+    "至": "reach",
+    "死": "die",
+    "易": "give",
+    "用": "use",
+    "才": "located",
+    "束": "bind",
+    "逐": "chase",
+    "入": "enter",
+    "出": "appear",
+    "朏": "crescent",
+    "視": "look"
+  },
+  "concepts": {
+    "cause": {
+      "weight": 2
+    },
+    "bright": {
+      "weight": 1.5
+    },
+    "white": {
+      "weight": 1.5
+    },
+    "red": {
+      "weight": 1.5
+    },
+    "black": {
+      "weight": 1.5
+    },
+    "yellow": {
+      "weight": 1.5
+    },
+    "straight": {
+      "weight": 1.5
+    },
+    "sharp": {
+      "weight": 1.5
+    },
+    "eye": {
+      "weight": 3
+    },
+    "ear": {
+      "weight": 3
+    },
+    "nose": {
+      "weight": 3
+    },
+    "tongue": {
+      "weight": 3
+    },
+    "mountain": {
+      "weight": 3
+    },
+    "dawn": {
+      "weight": 2
+    },
+    "evening": {
+      "weight": 2
+    },
+    "dry": {
+      "weight": 3
+    },
+    "fire": {
+      "weight": 2
+    },
+    "expose": {
+      "weight": 2.5
+    },
+    "roast": {
+      "weight": 2.5
+    },
+    "heat": {
+      "weight": 2
+    },
+    "burn": {
+      "weight": 3
+    },
+    "look": {
+      "weight": 3
+    },
+    "listen": {
+      "weight": 3
+    },
+    "hear": {
+      "weight": 3
+    },
+    "stop": {
+      "weight": 3
+    },
+    "extinguish": {
+      "weight": 3
+    },
+    "move": {
+      "weight": 3
+    },
+    "retreat": {
+      "weight": 3
+    },
+    "cross": {
+      "weight": 3
+    },
+    "water": {
+      "weight": 2
+    },
+    "sever": {
+      "weight": 3
+    },
+    "take": {
+      "weight": 3
+    },
+    "plant": {
+      "weight": 3
+    },
+    "give": {
+      "weight": 3
+    },
+    "located": {
+      "weight": 3
+    },
+    "reach": {
+      "weight": 3
+    },
+    "die": {
+      "weight": 3
+    },
+    "enter": {
+      "weight": 3
+    },
+    "appear": {
+      "weight": 3
+    },
+    "chase": {
+      "weight": 3
+    },
+    "bind": {
+      "weight": 3
+    },
+    "use": {
+      "weight": 3
+    },
+    "tool": {
+      "weight": 2
+    },
+    "crescent": {
+      "weight": 3
+    },
+    "moon": {
+      "weight": 2
+    },
+    "dark": {
+      "weight": 1.5
+    },
+    "curved": {
+      "weight": 1.5
+    },
+    "blunt": {
+      "weight": 1.5
+    },
+    "wet": {
+      "weight": 1.5
+    },
+    "force": {
+      "weight": 2
+    },
+    "gentle_fire": {
+      "weight": 2
+    },
+    "wood_material": {
+      "weight": 2
+    },
+    "ebony": {
+      "weight": 3
+    },
+    "disease": {
+      "weight": 3
+    },
+    "obedience": {
+      "weight": 3
+    },
+    "understand": {
+      "weight": 3
+    },
+    "bake": {
+      "weight": 2
+    },
+    "steam": {
+      "weight": 2
+    },
+    "wind": {
+      "weight": 2
+    },
+    "medical": {
+      "weight": 2
+    },
+    "finish": {
+      "weight": 3
+    },
+    "sea": {
+      "weight": 3
+    },
+    "cattle": {
+      "weight": 3
+    },
+    "mud": {
+      "weight": 3
+    },
+    "rice": {
+      "weight": 3
+    },
+    "walking": {
+      "weight": 1.5
+    },
+    "steady_gaze": {
+      "weight": 1.5
+    },
+    "intense_stare": {
+      "weight": 1.5
+    },
+    "close_peer": {
+      "weight": 1.5
+    },
+    "thermal": {
+      "weight": 2
+    }
+  }
+}
