@@ -10,9 +10,9 @@ MetaChinese is an experiment in how words carry meaning. Each root has a Chinese
 
 [快速上手 · Quick start](#quick-start) · [组合规范 · Specification](SPEC.md) · [双语样例 · Examples](examples/readings.json) · [贡献 · Contributing](CONTRIBUTING.md)
 
-**[这 35 个字是怎么选出来的？](docs/README.md)**　从「水 → 空位 → 泉 → 耳」看一次取舍，逐字核对早期用例、被撤回的候选与反例。26 份快照记录了每格的变动。
+**[这 35 个字是怎么选出来的？](https://miyuki4832.github.io/MetaChinese/)**　[文字版](docs/README.md)　从「水 → 空位 → 泉 → 耳」看一次取舍，逐字核对早期用例、被撤回的候选与反例。26 份快照记录了每格的变动。
 
-**[How were the 35 characters selected?](docs/README.md)** Follow the Water noun slot from 水 through a vacancy and 泉 to 耳. Compare 26 snapshots, references, rejected alternatives and open questions. The detailed notes are in Chinese.
+**[How were the 35 characters selected?](https://miyuki4832.github.io/MetaChinese/)** · [Text version](docs/README.md)　Follow the Water noun slot from 水 through a vacancy and 泉 to 耳. Compare 26 snapshots, references, rejected alternatives and open questions. The detailed notes are in Chinese.
 
 ## 从「听了，却没听见」开始 / Listening without hearing
 
